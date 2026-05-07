@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F4ECE1;
+    color: #1E1E1E;
+    line-height: 1.5;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+.btn--primary {
+    background: #262626;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(241, 114, 40, 0.3);
+}
+
+.btn--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(241, 114, 40, 0.4);
+}
+
+.btn--outline {
+    background: transparent;
+    border: 2px solid #F17228;
+    color: #F17228;
+}
+
+.btn--outline:hover {
+    background: #F17228;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn--large {
+    padding: 14px 32px;
+    font-size: 16px;
+}
+
+.btn--small {
+    padding: 8px 20px;
+    font-size: 13px;
+}
+
+/* Section Title */
+.section-title {
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 48px;
+    letter-spacing: -0.5px;
+    color: #1E1E1E;
+}
+
+/* HEADER */
+.header {
+    background: #F4ECE1;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 28px;
+    font-weight: 800;
+    text-decoration: none;
+    color: black;
+}
+
+.nav__list {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav__link {
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    color: #4A4A4A;
+    transition: 0.2s;
+}
+
+.nav__link:hover {
+    color: #F17228;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.user-actions__cart {
+    position: relative;
+    color: #1E1E1E;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    border-radius: 60px;
+    padding: 4px 4px 4px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.search-icon {
+    color: #B0B0B0;
+    font-size: 18px;
+}
+
+.search-input {
+    border: none;
+    padding: 12px 16px;
+    font-size: 16px;
+    font-family: inherit;
+    background: #F4ECE1;
+}
+
+.search-input::placeholder {
+    color: #B0B0B0;
+    font-weight: 400;
+}
+
+.search-divider {
+    width: 1px;
+    height: 30px;
+    background: #E0E0E0;
+    margin: 0 8px;
+}
+
+.user-actions__cart {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    padding: 8px 16px 8px 12px;
+    border-radius: 60px;
+    transition: all 0.3s ease;
+}
+
+.user-actions__cart:hover {
+    background: #FEFAF5;
+}
+
+.user-actions__cart-count {
+    position: absolute;
+    top: -10px; 
+    right: 0px; 
+    background: #E32636;
+    color: white;
+    font-size: 12px;
+    font-weight: 7;
+    font-family: Arial, sans-serif;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 
+        0 0 10px 2px rgba(227, 38, 54, 0.4),
+        0 0 20px 8px rgba(227, 38, 54, 0.15); 
+}
+
+.hero {
+    padding: 60px 0 40px;
+    background-color: #F4ECE1;
+}
+
+.hero__container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.hero__content {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero__title {
+    display: inline-block;
+    font-size: 80px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    letter-spacing: -1px;
+    color: #F17228;
+}
+
+.hero__title2 {
+    display: inline-block;
+}
+
+.hero__description {
+    font-size: 18px;
+    color: #6B6B6B;
+    margin-bottom: 32px;
+    line-height: 1.5;
+}
+
+.hero__buttons {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.hero__image {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+}
+
+.hero__image img {
+    max-width: 100%;
+    border-radius: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*@media (max-width: 768px) {
+    .search-container {
+        display: none;
+    }
+}*/
